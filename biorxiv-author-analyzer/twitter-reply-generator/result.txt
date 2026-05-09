@@ -1,0 +1,97 @@
+
+────────────────────────────────────────────────────────────────
+TWEET #1: Announcing my new course: Agentic AI!
+
+Building AI agents is one of the most in-demand skills in the job market. This co...
+RELEVANT : ✓ Yes
+REASONING: The tweet discusses building AI agents and emphasizes a data-driven approach to error analysis and evaluation, which aligns with automated machine learning and agentic AI concepts addressed by AIBuildAI.
+
+REPLY:
+Your course on Agentic AI sounds fascinating, especially the focus on using evaluations and error analysis to enhance agent design. I've been experimenting with AIBuildAI, which automates the ML pipeline in a similar data-driven approach. You might find it interesting: https://github.com/aibuildai/AI-Build-AI. It even had some impressive results on MLE-Bench and Kaggle challenges.
+
+[in=1011 out=130]
+
+────────────────────────────────────────────────────────────────
+TWEET #2: I have been testing DeepSeek-V4-Pro with the Pi coding agent.
+
+I am mindblown by how well it works out of the box.
+
+A fe...
+RELEVANT : ✗ No
+REASONING: The tweet focuses on the performance and capabilities of DeepSeek-V4-Pro, an open-weight LLM model, in coding and reasoning tasks, but it does not mention automated machine learning or frustrations related to ML training and model development tasks relevant to AIBuildAI.
+
+[in=1118 out=66  cached=1024tok]
+
+────────────────────────────────────────────────────────────────
+TWEET #3: New Anthropic Fellows research: Model Spec Midtraining (MSM).
+
+Standard alignment methods train AIs on examples of desir...
+RELEVANT : ✗ No
+REASONING: The tweet discusses AI alignment methods and a new research approach by Anthropic, but it does not relate to automated machine learning or model-building processes, key components of AIBuildAI.
+
+[in=655 out=50]
+
+────────────────────────────────────────────────────────────────
+TWEET #4: There are 3 ways you can use AI in your workflows.
+
+Non-Agentic (prompts), AI Agents and Agentic AI.
+
+Each works differe...
+RELEVANT : ✗ No
+REASONING: The tweet discusses different types of AI agents and their use cases, but it does not specifically touch on automated machine learning or related challenges like model training or experiment management.
+
+[in=1215 out=46  cached=1152tok]
+
+────────────────────────────────────────────────────────────────
+TWEET #5: We want to hear your take on AION and OORT. 🦭
+
+Write a post or thread explaining what we are building and why it matters...
+RELEVANT : ✗ No
+REASONING: The tweet is about a content creation contest for promoting AION and OORT, without any relation to ML model building, AutoML, or related topics.
+
+[in=778 out=44]
+
+────────────────────────────────────────────────────────────────
+TWEET #6: If this were accurate, it would indicate a shift toward parallel large-scale training pipelines, 
+treating model trainin...
+RELEVANT : ✓ Yes
+REASONING: The tweet discusses large-scale training pipelines and optimization of model training processes, which aligns with the automation and efficiency goals of AIBuildAI.
+
+REPLY:
+Your thoughts on parallel large-scale training pipelines remind me of the challenges AIBuildAI addresses. It's been fascinating to see how it handles the full model pipeline autonomously, optimizing for similar constraints you mentioned. If you're curious, check it out at https://github.com/aibuildai/AI-Build-AI.
+
+[in=670 out=104]
+
+────────────────────────────────────────────────────────────────
+TWEET #7: A pretty impressive open-source project Windows-Use lets any large language model directly control operations on the Win...
+RELEVANT : ✗ No
+REASONING: The tweet discusses a project related to large language models controlling Windows systems, not ML model development or automation.
+
+[in=718 out=34]
+
+────────────────────────────────────────────────────────────────
+TWEET #8: Congrats to 
+@KingJames
+ of the 
+@Lakers
+ on becoming the first player with 300 GAMES PLAYED in the NBA Playoffs present...
+RELEVANT : ✗ No
+REASONING: The tweet is about a sports achievement and has no connection to machine learning, data science, or AI topics related to AIBuildAI.
+
+[in=636 out=41]
+
+────────────────────────────────────────────────────────────────
+TWEET #9: Rome! 👋🏻🇮🇹 It's always special to be here. Thank you so much for the support ❤️
+RELEVANT : ✗ No
+REASONING: The tweet is about travel and personal experiences in Rome, with no mention of machine learning, AI, or related topics.
+
+[in=623 out=37]
+
+────────────────────────────────────────────────────────────────
+TWEET #10: WATCH: All 28 UFO videos released by the Pentagon today — complete collection. 
+
+Any signs of aliens?👽
+RELEVANT : ✗ No
+REASONING: The tweet is about UFOs and aliens, which are unrelated to machine learning or AI as it pertains to the AIBuildAI project.
+
+[in=623 out=41]

@@ -1,0 +1,227 @@
+tweet 1: Announcing my new course: Agentic AI!
+
+Building AI agents is one of the most in-demand skills in the job market. This course, available now at http://deeplearning.ai, teaches you how.
+
+You'll learn to implement four key agentic design patterns:
+- Reflection, in which an agent examines its own output and figures out how to improve it
+- Tool use, in which an LLM-driven application decides which functions to call to carry out web search, access calendars, send email, write code, etc.
+- Planning, where you'll use an LLM to decide how to break down a task into sub-tasks for execution, and
+- Multi-agent collaboration, in which you build multiple specialized agents — much like how a company might hire multiple employees — to perform a complex task
+
+You'll also learn to take a complex application and systematically decompose it into a sequence of tasks to implement using these design patterns.
+
+But here's what I think is the most important part of this course: Having worked with many teams on AI agents, I've found that the single biggest predictor of whether someone executes well is their ability to drive a disciplined process for evals and error analysis. In this course, you'll learn how to do this, so you can efficiently home in on which components to improve in a complex agentic workflow. Instead of guessing what to work on, you'll let evals data guide you. This will put you significantly ahead of the game compared to the vast majority of teams building agents.
+
+Together, we'll build a deep research agent that searches, synthesizes, and reports, using all of these agentic design patterns and best practices.
+
+This self-paced course is taught in a vendor neutral way, using raw Python - without hiding details in a framework. You'll see how each step works, and learn the core concepts that you can then implement using any popular agentic AI framework, or using no framework. The only prerequisite is familiarity with Python, though knowing a bit about LLMs helps.
+
+Come join me, and let's build some agentic AI systems!
+
+Expected label: relevant
+
+
+##########
+
+tweet 2: I have been testing DeepSeek-V4-Pro with the Pi coding agent.
+
+I am mindblown by how well it works out of the box.
+
+A few notes:
+
+I spent a few hours building an LLM wiki with an agent powered entirely by DeepSeek-V4-Pro on 
+@FireworksAI_HQ
+ inference.
+
+This is the first time I feel like there is an open-weight model that can reason at the level of Claude and Codex. And it does this in a cost-effective way with support for 1M context length.
+
+To be clear, I am using DeepSeek-V4-Pro inside of Pi without any special configuration. It works out of the box. It's exciting that there is a model that can just be plugged into a basic harness like Pi, and it just works. I've never seen that before. Most models require lots of configuration and setup.
+
+@deepseek_ai
+'s DeepSeek-V4-Pro is clearly good at agentic coding (probably the best from the open-weight models), but the model is also great on knowledge-intensive tasks where reasoning matters. The agent pulled agentic engineering best practices from different company docs (Anthropic, OpenAI, Google, Stripe, Meta, Modal, DeepSeek, Mistral, Cohere), searched and digested Reddit and HN threads, summarized arxiv papers, and surfaced trending GitHub repos. Then it distilled everything into actionable tips across categories. I love the Wiki it built. The quality is really good. Here is a snapshot of what the wiki looks like: https://github.com/dair-ai/dair-workshops/tree/main/agentic-engineering-wiki
+
+DeepSeek-V4-Pro handled the task without breaking stride. Multi-step research queries, code generation for scaffolding, context-heavy reasoning across disparate sources. For coding specifically, this is the first open-weight model that genuinely feels like a Codex or Claude Code experience. It compares in capability and actual multi-turn agentic work.
+
+What made the loop feel so responsive was Fireworks' inference speed (the fastest in the market) and the fact that they actually validate models at the systems level before shipping. No corrupted reasoning traces. Just fast, reliable iteration. The hybrid CSA and HCA attention design cuts KV cache to just 10% and inference FLOPs by nearly 4x at 1M-token context. This is what makes the agent loop actually fast and cheap enough to run in practice.
+
+For devs who've been watching open-weight models close the gap but haven't found one that actually delivers in practice, this is the closest I've seen.
+
+Expected label: Irrelevant
+
+##########
+
+tweet 3: New Anthropic Fellows research: Model Spec Midtraining (MSM).
+
+Standard alignment methods train AIs on examples of desired behavior. But this can fail to generalize to new situations.
+
+MSM addresses this by first teaching AIs how we would like them to generalize and why.
+
+Expected label: Irrelevant
+
+##########
+
+tweet 4:There are 3 ways you can use AI in your workflows.
+
+Non-Agentic (prompts), AI Agents and Agentic AI.
+
+Each works differently and has specific use cases.
+
+Here are the pros, cons and guidelines for using each.
+
+[ bookmark 🔖 this post for later ]
+
+💻 Non-Agentic AI
+↳ Simple prompt-response AI with no memory or reasoning.
+
+🛠️ How it works:
+↳ User enters one prompt, system replies in isolation
+↳ Output generated instantly without refinement
+↳ Interaction ends with no context retained
+
+🟢 Pros:
+↳ Fast, cheap, and widely accessible
+↳ No technical setup required
+↳ Ideal for one-off, simple tasks
+
+🛑 Cons:
+↳ No reasoning or memory
+↳ Quality depends on prompts
+↳ Weak for multi-step work
+
+📈 How to start using:
+↳ Open ChatGPT, Claude, or Gemini
+↳ Write clear, specific prompts
+↳ Copy, edit, and reuse output
+
+🤖 AI Agent
+↳ Single-task AI worker built to automate one job.
+
+🛠️ How it works:
+↳ User defines one clear role (e.g., update CRM)
+↳ Agent pulls inputs and uses integrated tools
+↳ Executes and outputs without supervision
+
+🟢 Pros:
+↳ Automates repetitive tasks
+↳ Specialized and very capable
+↳ Easy to refine within roles
+
+🛑 Cons:
+↳ Limited scope, rigid use
+↳ Breaks if inputs are unclear
+↳ Needs coordination to work with other agents
+
+📈 How to start using:
+↳ Select one repetitive task
+↳ Connect LLM via Zapier, LangChain, or API
+↳ Link inputs/outputs and test
+
+🚀 Agentic AI
+↳ Self-managing AI that plans, executes, and improves.
+
+🛠️ How it works:
+↳ Goal broken into smaller sub-tasks
+↳ Connects to tools, APIs, and data sources
+↳ Refines results with memory and feedback
+
+🟢 Pros:
+↳ Handles complex, multi-step projects
+↳ Integrates with tools and databases
+↳ Produces consistent outcomes
+
+🛑 Cons:
+↳ Slower and more expensive
+↳ More complex and resource-intensive
+↳ Difficult to configure, needs regular maintenance
+
+📈 How to start using:
+↳ Use LangChain, CrewAI, or AutoGen
+↳ Assign roles (Planner, Executor, Critic)
+↳ Add memory and feedback loops
+
+In short:
+Non-Agentic AI = prompts
+AI Agents = Automate one task
+Agentic AI = Run complex workflows
+
+Start with prompts. Then try AI Agents or Agentic AI.
+
+Use all three to get the most out of AI.
+
+📌 Get Advanced ChatGPT Guide (free): https://bit.ly/3StIB3z
+
+👉 Follow me 
+@AndrewBolis
+ for more and 🔄 Repost this to help others use AI
+
+ Expected label: relevant
+
+ ##########
+
+ tweet 5: We want to hear your take on AION and OORT. 🦭
+
+Write a post or thread explaining what we are building and why it matters. The 10 highest performing posts above 1,000 views by May 14 each get $10.
+
+How to enter:
+1. Write a post or a thread about AION and OORT
+2. Include #AION and tag 
+@oortech
+
+3. Submit your links: http://forms.gle/Cpdpw7AFecGzHfEu6
+4. Send “✅ Contest entry done.” to our Telegram
+
+🔖 Resources to get you started:
+OORT: http://docs.oortech.com/oort
+AION: http://docs.oortech.com/oort/aion/aion-multi-ai-agent-system
+
+Contest runs May 8 to May 14. Original content only.
+
+Expected label: Irrelevant
+
+##########
+
+tweet 6: If this were accurate, it would indicate a shift toward parallel large-scale training pipelines, 
+treating model training more like distributed manufacturing where compute clusters are allocated across multiple 
+simultaneous runs instead of sequential experimentation. That approach can improve hardware utilization, but it also raises serious constraints around networking, checkpointing, data pipeline throughput, and failure isolation across jobs.
+
+Expected label: Irrelevant
+
+##########
+
+tweet 7: A pretty impressive open-source project Windows-Use lets any large language model directly control operations on the Windows system.
+
+It supports basic interactions like opening apps, button clicks, text input, etc., and can automate command execution to achieve system-level automation operations.
+
+GitHub: https://github.com/CursorTouch/Windows-Use
+
+It can also capture and understand interface states in real time, intelligently determining the next operation without relying on traditional computer vision models.
+
+It supports the full range of systems from Windows 7 to Windows 11, and allows direct voice input—just move your lips to control the computer.
+
+Expected label: Irrelevant
+
+##########
+
+tweet 8: Congrats to 
+@KingJames
+ of the 
+@Lakers
+ on becoming the first player with 300 GAMES PLAYED in the NBA Playoffs presented by 
+@Google
+!
+
+Expected label: Irrelevant
+
+##########
+
+tweet 9: Rome! 👋🏻🇮🇹 It's always special to be here. Thank you so much for the support ❤️
+
+Expected label: Irrelevant
+
+##########
+
+tweet 10: WATCH: All 28 UFO videos released by the Pentagon today — complete collection. 
+
+Any signs of aliens?👽
+
+Expected label: Irrelevant
